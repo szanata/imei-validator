@@ -1,13 +1,6 @@
 *{
   font-family:courier,sans-serif;
 }
-/* github ribbon */
-a[href="http://github.com/madeinstefano/imei-validator"] img{
-  position:absolute;
-  top:0;
-  left:0;
-  border:0;
-}
 body{
   margin:0px;
   padding:0px;
